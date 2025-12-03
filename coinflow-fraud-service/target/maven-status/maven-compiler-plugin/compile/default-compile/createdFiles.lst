@@ -1,0 +1,5 @@
+com/coinflow/fraud/FraudApplication.class
+com/coinflow/fraud/listener/FraudListener.class
+com/coinflow/fraud/event/FraudEvents.class
+com/coinflow/fraud/event/FraudEvents$FraudCheckResultEvent.class
+com/coinflow/fraud/event/FraudEvents$PaymentInitiatedEvent.class
